@@ -54,4 +54,4 @@ I am seeking an **internship or junior developer role** where I can contribute t
 
 ---
 
-⭐️ _Open to software engineering opportunities, collaborative projects, and new learning experiences._
+ _Open to software engineering opportunities, collaborative projects, and new learning experiences._
